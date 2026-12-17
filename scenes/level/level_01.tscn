@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bnwjoh6657132"]
+
+[ext_resource type="PackedScene" uid="uid://ddtqen4k4u33x" path="res://scenes/level_template.tscn" id="1_2r62q"]
+[ext_resource type="PackedScene" uid="uid://cbjuk4uyeqq3h" path="res://scenes/platform.tscn" id="2_83vdy"]
+[ext_resource type="PackedScene" uid="uid://dlqnnyarcsgx1" path="res://scenes/spikes.tscn" id="3_3gack"]
+
+[node name="TestLevel" unique_id=119436254 instance=ExtResource("1_2r62q")]
+next_level = "uid://dq15t32qkxpo7"
+
+[node name="Player" parent="." index="1" unique_id=851405441]
+position = Vector2(100, 660)
+
+[node name="Platform" parent="." index="8" unique_id=1900084959 instance=ExtResource("2_83vdy")]
+position = Vector2(640, 688)
+size = Vector2(1280, 20)
+
+[node name="Platform2" parent="." index="9" unique_id=308547496 instance=ExtResource("2_83vdy")]
+position = Vector2(544.00006, 600)
+scale = Vector2(1.852, 1)
+size = Vector2(100, 20)
+
+[node name="Platform3" parent="." index="10" unique_id=607615607 instance=ExtResource("2_83vdy")]
+position = Vector2(768, 520)
+
+[node name="Spikes" parent="." index="11" unique_id=1543787897 instance=ExtResource("3_3gack")]
+position = Vector2(784, 662)

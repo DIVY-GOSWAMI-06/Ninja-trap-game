@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://ddtqen4k4u33x"]
+
+[ext_resource type="Script" uid="uid://c2wp80tafdyp3" path="res://scripts/level.gd" id="1_0ra3k"]
+[ext_resource type="PackedScene" uid="uid://bccp0ywbs8jyi" path="res://scenes/player.tscn" id="2_cdatj"]
+[ext_resource type="Script" uid="uid://dpp1y2rbv5tjt" path="res://scripts/hazards.gd" id="4_t0jqh"]
+[ext_resource type="PackedScene" uid="uid://bdh4wd7136mao" path="res://scenes/key.tscn" id="5_hj7jb"]
+[ext_resource type="PackedScene" uid="uid://dprm2pe3s1bdk" path="res://scenes/door.tscn" id="6_h2vd2"]
+[ext_resource type="PackedScene" uid="uid://dsqws2fbd0hp8" path="res://scenes/touch_controls.tscn" id="7_8yqn4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dok5e"]
+size = Vector2(40, 900)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bqfw3"]
+size = Vector2(40, 900)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rnurl"]
+size = Vector2(3000, 60)
+
+[node name="TestLevel" type="Node2D" unique_id=119436254]
+script = ExtResource("1_0ra3k")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1377602556]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.07058824, 0.078431375, 0.12156863, 1)
+
+[node name="Player" parent="." unique_id=851405441 instance=ExtResource("2_cdatj")]
+position = Vector2(97, 660)
+
+[node name="WallLeft" type="StaticBody2D" parent="." unique_id=1843738740]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft" unique_id=359861017]
+position = Vector2(-20, 360)
+shape = SubResource("RectangleShape2D_dok5e")
+
+[node name="WallRight" type="StaticBody2D" parent="." unique_id=861391629]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight" unique_id=1303112987]
+position = Vector2(1300, 360)
+shape = SubResource("RectangleShape2D_bqfw3")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=462751245]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("4_t0jqh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=746625382]
+position = Vector2(640, 900)
+shape = SubResource("RectangleShape2D_rnurl")
+
+[node name="Key" parent="." unique_id=516736348 instance=ExtResource("5_hj7jb")]
+position = Vector2(776, 502)
+
+[node name="Door" parent="." unique_id=1540351260 instance=ExtResource("6_h2vd2")]
+position = Vector2(1040, 680)
+
+[node name="TouchControls" parent="." unique_id=2046069781 instance=ExtResource("7_8yqn4")]

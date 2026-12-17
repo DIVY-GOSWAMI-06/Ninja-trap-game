@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dq15t32qkxpo7"]
+
+[ext_resource type="PackedScene" uid="uid://ddtqen4k4u33x" path="res://scenes/level_template.tscn" id="1_u3cpk"]
+[ext_resource type="PackedScene" uid="uid://cbjuk4uyeqq3h" path="res://scenes/platform.tscn" id="2_e4unh"]
+[ext_resource type="PackedScene" uid="uid://dlqnnyarcsgx1" path="res://scenes/spikes.tscn" id="3_56gcw"]
+
+[node name="TestLevel" unique_id=119436254 instance=ExtResource("1_u3cpk")]
+
+[node name="Platform" parent="." index="8" unique_id=1900084959 instance=ExtResource("2_e4unh")]
+position = Vector2(640, 688)
+size = Vector2(1280, 20)
+
+[node name="Platform2" parent="." index="9" unique_id=1686883405 instance=ExtResource("2_e4unh")]
+position = Vector2(632, 592)
+
+[node name="Spikes" parent="." index="10" unique_id=1543787897 instance=ExtResource("3_56gcw")]
+position = Vector2(352, 662)
+
+[node name="Spikes2" parent="." index="11" unique_id=1190862942 instance=ExtResource("3_56gcw")]
+position = Vector2(384, 662)

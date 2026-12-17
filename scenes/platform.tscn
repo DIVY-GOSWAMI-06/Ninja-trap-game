@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cbjuk4uyeqq3h"]
+
+[ext_resource type="Script" uid="uid://r2nyx7xiwpm6" path="res://scripts/platform.gd" id="1_ba0x2"]
+
+[node name="Platform" type="StaticBody2D" unique_id=1900084959]
+script = ExtResource("1_ba0x2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1207355690]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=283388595]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.556, 0, 0.081, 1)

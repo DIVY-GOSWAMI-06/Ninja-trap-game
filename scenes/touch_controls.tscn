@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dsqws2fbd0hp8"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ahbqi"]
+size = Vector2(160, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7gix3"]
+size = Vector2(160, 160)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_4asn1"]
+size = Vector2(160, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dw7u0"]
+size = Vector2(160, 160)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_fyxdr"]
+size = Vector2(160, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kpk0m"]
+size = Vector2(160, 160)
+
+[node name="TouchControls" type="CanvasLayer" unique_id=2046069781]
+
+[node name="LeftButton" type="TouchScreenButton" parent="." unique_id=1079951565]
+modulate = Color(1, 1, 1, 0.13725491)
+position = Vector2(40, 500)
+texture_normal = SubResource("PlaceholderTexture2D_ahbqi")
+shape = SubResource("RectangleShape2D_7gix3")
+passby_press = true
+action = "move_left"
+visibility_mode = 1
+
+[node name="RightButton" type="TouchScreenButton" parent="." unique_id=1816071173]
+modulate = Color(1, 1, 1, 0.13725491)
+position = Vector2(230, 500)
+texture_normal = SubResource("PlaceholderTexture2D_4asn1")
+shape = SubResource("RectangleShape2D_dw7u0")
+passby_press = true
+action = "move_right"
+visibility_mode = 1
+
+[node name="JumpButton" type="TouchScreenButton" parent="." unique_id=281642332]
+modulate = Color(1, 1, 1, 0.13725491)
+position = Vector2(1080, 500)
+texture_normal = SubResource("PlaceholderTexture2D_fyxdr")
+shape = SubResource("RectangleShape2D_kpk0m")
+action = "jump"
+visibility_mode = 1

@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://dpp1y2rbv5tjt" path="res://scripts/hazards.gd" id="4_qcd3b"]
 [ext_resource type="PackedScene" uid="uid://bdh4wd7136mao" path="res://scenes/key.tscn" id="5_tmr53"]
 [ext_resource type="PackedScene" uid="uid://dprm2pe3s1bdk" path="res://scenes/door.tscn" id="6_qcd3b"]
+[ext_resource type="PackedScene" uid="uid://dsqws2fbd0hp8" path="res://scenes/touch_controls.tscn" id="7_88ety"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ijpl0"]
 size = Vector2(528, 40)
@@ -120,3 +121,5 @@ position = Vector2(776, 502)
 
 [node name="Door" parent="." unique_id=1540351260 instance=ExtResource("6_qcd3b")]
 position = Vector2(1040, 680)
+
+[node name="TouchControls" parent="." unique_id=2046069781 instance=ExtResource("7_88ety")]

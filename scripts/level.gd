@@ -1,5 +1,7 @@
 extends Node2D
 
+@export_file("*.tscn") var next_level: String
+
 @onready var player = $Player
 @onready var key = $Key
 @onready var door = $Door
@@ -19,5 +21,9 @@ func _on_key_collected():
 	door.set_open(true)
 
 func _on_door_reached():
-	if has_key:
-		print("Level complete!")
+	if not has_key:
+		return
+	if next_level != "":
+		get_tree().change_scene_to_file.call_deferred(next_level)
+	else:
+		print("Last level done!")
