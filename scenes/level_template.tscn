@@ -14,7 +14,10 @@ size = Vector2(40, 900)
 size = Vector2(40, 900)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rnurl"]
-size = Vector2(3000, 60)
+size = Vector2(10000, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ijpl0"]
+size = Vector2(10000, 40)
 
 [node name="TestLevel" type="Node2D" unique_id=119436254]
 script = ExtResource("1_0ra3k")
@@ -39,12 +42,12 @@ shape = SubResource("RectangleShape2D_dok5e")
 position = Vector2(1300, 360)
 shape = SubResource("RectangleShape2D_bqfw3")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=462751245]
+[node name="Killzone" type="Area2D" parent="." unique_id=462751245]
 collision_layer = 4
 collision_mask = 2
 script = ExtResource("4_t0jqh")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=746625382]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=746625382]
 position = Vector2(640, 900)
 shape = SubResource("RectangleShape2D_rnurl")
 
@@ -55,3 +58,8 @@ position = Vector2(776, 502)
 position = Vector2(1040, 680)
 
 [node name="TouchControls" parent="." unique_id=2046069781 instance=ExtResource("7_8yqn4")]
+
+[node name="Ceiling" type="Area2D" parent="." unique_id=69408977]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ceiling" unique_id=920774774]
+shape = SubResource("RectangleShape2D_ijpl0")

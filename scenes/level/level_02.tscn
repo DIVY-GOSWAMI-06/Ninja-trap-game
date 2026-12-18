@@ -4,7 +4,25 @@
 [ext_resource type="PackedScene" uid="uid://cbjuk4uyeqq3h" path="res://scenes/platform.tscn" id="2_e4unh"]
 [ext_resource type="PackedScene" uid="uid://dlqnnyarcsgx1" path="res://scenes/spikes.tscn" id="3_56gcw"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_56gcw"]
+size = Vector2(40, 900)
+
 [node name="TestLevel" unique_id=119436254 instance=ExtResource("1_u3cpk")]
+next_level = "uid://bif5vdvia4mql"
+level_width = 2600
+
+[node name="ColorRect" parent="." index="0" unique_id=1377602556]
+offset_right = 2272.0
+
+[node name="WallRight" parent="." index="3" unique_id=861391629]
+position = Vector2(2610, 0)
+
+[node name="CollisionShape2D" parent="WallRight" index="0" unique_id=1303112987]
+position = Vector2(-321, 360)
+shape = SubResource("RectangleShape2D_56gcw")
+
+[node name="Door" parent="." index="6" unique_id=1540351260]
+position = Vector2(2000, 680)
 
 [node name="Platform" parent="." index="8" unique_id=1900084959 instance=ExtResource("2_e4unh")]
 position = Vector2(640, 688)
@@ -18,3 +36,10 @@ position = Vector2(352, 662)
 
 [node name="Spikes2" parent="." index="11" unique_id=1190862942 instance=ExtResource("3_56gcw")]
 position = Vector2(384, 662)
+
+[node name="CollisionShape2D" parent="Ceiling" parent_id_path=PackedInt32Array(69408977) index="0" unique_id=920774774]
+position = Vector2(-48, 0)
+
+[node name="Platform3" parent="." index="13" unique_id=1523113416 instance=ExtResource("2_e4unh")]
+position = Vector2(1772, 688)
+size = Vector2(1000, 20)

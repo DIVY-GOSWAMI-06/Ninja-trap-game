@@ -9,7 +9,7 @@ size = Vector2(28, 40)
 size = Vector2(28, 40)
 
 [node name="Player" type="CharacterBody2D" unique_id=851405441 groups=["player"]]
-collision_layer = 2
+collision_layer = 3
 script = ExtResource("1_3vyb7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2118431723]
@@ -17,3 +17,7 @@ texture = SubResource("PlaceholderTexture2D_ijpl0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=793488401]
 shape = SubResource("RectangleShape2D_ijpl0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1809678022]
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0

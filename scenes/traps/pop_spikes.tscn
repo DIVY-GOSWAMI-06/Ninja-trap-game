@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b0u6rs3qpo2ra"]
+
+[ext_resource type="Script" uid="uid://b603t7qo5mx48" path="res://scripts/pop_spikes.gd" id="1_e7w17"]
+[ext_resource type="PackedScene" uid="uid://dlqnnyarcsgx1" path="res://scenes/spikes.tscn" id="2_wtcpv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ijpl0"]
+size = Vector2(160, 120)
+
+[node name="PopSpikes" type="Node2D" unique_id=1688076916]
+script = ExtResource("1_e7w17")
+
+[node name="Trigger" type="Area2D" parent="." unique_id=1912210876]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Trigger" unique_id=1431918694]
+shape = SubResource("RectangleShape2D_ijpl0")
+
+[node name="Spikes" parent="." unique_id=1543787897 instance=ExtResource("2_wtcpv")]

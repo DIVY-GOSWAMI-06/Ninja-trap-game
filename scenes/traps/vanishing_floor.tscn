@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bs1pj0xvxyti2"]
+
+[ext_resource type="Script" uid="uid://dqxv0sjp78bqx" path="res://scripts/vanishing_floor.gd" id="1_bt8bn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ijpl0"]
+size = Vector2(120, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dok5e"]
+size = Vector2(110, 10)
+
+[node name="VanishingFloor" type="StaticBody2D" unique_id=690477898]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_bt8bn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=476861635]
+offset_left = -60.0
+offset_top = -10.0
+offset_right = 60.0
+offset_bottom = 10.0
+color = Color(0.5555755, 0, 0.080945395, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1555996877]
+shape = SubResource("RectangleShape2D_ijpl0")
+
+[node name="Sensor" type="Area2D" parent="." unique_id=1921711851]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sensor" unique_id=1863665897]
+position = Vector2(0, -15)
+shape = SubResource("RectangleShape2D_dok5e")
+
+[node name="Timer" type="Timer" parent="." unique_id=493366619]
+one_shot = true

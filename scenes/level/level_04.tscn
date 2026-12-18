@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://wb06im6u6tpp"]
+
+[ext_resource type="PackedScene" uid="uid://ddtqen4k4u33x" path="res://scenes/level_template.tscn" id="1_g0h51"]
+[ext_resource type="PackedScene" uid="uid://cbjuk4uyeqq3h" path="res://scenes/platform.tscn" id="2_lw5ng"]
+[ext_resource type="PackedScene" uid="uid://bs1pj0xvxyti2" path="res://scenes/traps/vanishing_floor.tscn" id="3_d0q5m"]
+[ext_resource type="PackedScene" uid="uid://da01elb14cl5g" path="res://scenes/traps/fake_door.tscn" id="4_rwaw0"]
+[ext_resource type="PackedScene" uid="uid://b0u6rs3qpo2ra" path="res://scenes/traps/pop_spikes.tscn" id="5_0hrwj"]
+
+[node name="TestLevel" unique_id=119436254 instance=ExtResource("1_g0h51")]
+next_level = "uid://bif5vdvia4mql"
+level_width = 1800
+
+[node name="ColorRect" parent="." index="0" unique_id=1377602556]
+offset_right = 1800.0
+
+[node name="CollisionShape2D" parent="WallRight" parent_id_path=PackedInt32Array(861391629) index="0" unique_id=1303112987]
+position = Vector2(1800, 360)
+
+[node name="Door" parent="." index="6" unique_id=1540351260]
+position = Vector2(1632, 680)
+
+[node name="Platform" parent="." index="9" unique_id=1900084959 instance=ExtResource("2_lw5ng")]
+position = Vector2(500, 690)
+size = Vector2(1000, 20)
+
+[node name="VanishingFloor" parent="." index="10" unique_id=690477898 instance=ExtResource("3_d0q5m")]
+position = Vector2(1060, 690)
+
+[node name="Platform2" parent="." index="11" unique_id=1377934242 instance=ExtResource("2_lw5ng")]
+position = Vector2(1471, 690)
+size = Vector2(700, 20)
+
+[node name="Platform3" parent="." index="12" unique_id=620473440 instance=ExtResource("2_lw5ng")]
+position = Vector2(408, 616)
+
+[node name="Platform4" parent="." index="13" unique_id=1133428473 instance=ExtResource("2_lw5ng")]
+position = Vector2(688, 544)
+
+[node name="Door2" parent="." index="14" unique_id=439245981 instance=ExtResource("4_rwaw0")]
+position = Vector2(1096, 680)
+
+[node name="PopSpikes" parent="." index="15" unique_id=1688076916 instance=ExtResource("5_0hrwj")]
+position = Vector2(688, 664)
+
+[node name="PopSpikes2" parent="." index="16" unique_id=1561641794 instance=ExtResource("5_0hrwj")]
+position = Vector2(1352, 664)

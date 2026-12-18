@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bif5vdvia4mql"]
+
+[ext_resource type="PackedScene" uid="uid://ddtqen4k4u33x" path="res://scenes/level_template.tscn" id="1_r255u"]
+[ext_resource type="PackedScene" uid="uid://cbjuk4uyeqq3h" path="res://scenes/platform.tscn" id="2_1nk3k"]
+[ext_resource type="PackedScene" uid="uid://bs1pj0xvxyti2" path="res://scenes/traps/vanishing_floor.tscn" id="3_2u4e0"]
+[ext_resource type="PackedScene" uid="uid://dlqnnyarcsgx1" path="res://scenes/spikes.tscn" id="4_6b2kf"]
+
+[node name="TestLevel" unique_id=119436254 instance=ExtResource("1_r255u")]
+next_level = "uid://wb06im6u6tpp"
+level_width = 2000
+
+[node name="ColorRect" parent="." index="0" unique_id=1377602556]
+offset_left = -16.0
+offset_right = 1976.0
+
+[node name="WallRight" parent="." index="3" unique_id=861391629]
+position = Vector2(2001, 0)
+
+[node name="CollisionShape2D" parent="WallRight" index="0" unique_id=1303112987]
+position = Vector2(-33, 360)
+
+[node name="Key" parent="." index="5" unique_id=516736348]
+position = Vector2(1544, 520)
+
+[node name="Door" parent="." index="6" unique_id=1540351260]
+position = Vector2(1816, 680)
+
+[node name="CollisionShape2D" parent="Ceiling" parent_id_path=PackedInt32Array(69408977) index="0" unique_id=920774774]
+position = Vector2(8, 0)
+
+[node name="Platform" parent="." index="9" unique_id=1900084959 instance=ExtResource("2_1nk3k")]
+position = Vector2(400, 688)
+size = Vector2(800, 20)
+
+[node name="VanishingFloor" parent="." index="10" unique_id=690477898 instance=ExtResource("3_2u4e0")]
+position = Vector2(856, 688)
+
+[node name="Platform2" parent="." index="11" unique_id=103771030 instance=ExtResource("2_1nk3k")]
+position = Vector2(1440, 688)
+size = Vector2(1050, 20)
+
+[node name="Platform3" parent="." index="12" unique_id=2137001218 instance=ExtResource("2_1nk3k")]
+position = Vector2(1168, 600)
+
+[node name="Spikes" parent="." index="13" unique_id=1543787897 instance=ExtResource("4_6b2kf")]
+position = Vector2(1152, 576)
+
+[node name="Platform4" parent="." index="14" unique_id=1403316618 instance=ExtResource("2_1nk3k")]
+position = Vector2(1464, 552)
